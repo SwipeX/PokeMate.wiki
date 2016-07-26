@@ -12,7 +12,9 @@
 ## Troubleshooting
 
 > `java is not a recognized command`
+
 _You need to correct install and setup java_
 
 > 502 error
+
 _The login server is offline_
