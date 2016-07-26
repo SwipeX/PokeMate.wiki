@@ -4,7 +4,8 @@
 
 ## Process
 * If using PTC, double clicking the file will work.
-* Otherwise, open terminal/cmd and navigate to the folder containing the file. `cd /my/file/location/Pokemate.jar`
+* Otherwise, open terminal/cmd and navigate to the folder containing the file.
+ `cd /my/file/location/Pokemate.jar`
 * execute `java -jar Pokemate.jar`
 
 ## Troubleshooting
