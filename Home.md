@@ -1,6 +1,7 @@
 # Running the Jar
 ## Requirements
 * Java 8
+* config.properties file
 
 ## Process
 * If using PTC, double clicking the file will work.
